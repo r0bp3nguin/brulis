@@ -1,0 +1,29 @@
+{
+  "id": "20261202-30-trèves-4404343",
+  "feu": "Trèves (30)",
+  "statut": "mesure",
+  "commune": "Trèves",
+  "departement": "30",
+  "surface_ha": 14.5,
+  "n_polygones": 2,
+  "premier_point_chaud": "2026-12-02",
+  "dernier_point_chaud": "2026-12-02",
+  "n_points_chauds": 5,
+  "frp_total": 65.18,
+  "image_avant": {
+    "id": "S2C_31TEJ_20261202_1_L2A",
+    "date": "2026-12-02",
+    "nuages_pct": 48.461205
+  },
+  "image_apres": {
+    "id": "S2A_31TEJ_20261204_1_L2A",
+    "date": "2026-12-04",
+    "nuages_pct": 74.892813
+  },
+  "tuile": "MGRS-31TEJ",
+  "seuil_dnbr": 0.15,
+  "nbr_avant_median": 0.249,
+  "part_masquee": 0.373,
+  "latence_jours": 2,
+  "calcule_le": "2026-12-04T23:15:04Z"
+}

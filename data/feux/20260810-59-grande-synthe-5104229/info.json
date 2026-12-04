@@ -1,17 +1,17 @@
 {
   "id": "20260810-59-grande-synthe-5104229",
-  "feu": "Grande-Synthe (59)",
+  "feu": "Dunkerque (59)",
   "statut": "en_attente",
-  "motif_attente": "images trop couvertes par les nuages ou la fumée",
-  "commune": "Grande-Synthe",
+  "motif_attente": "aucune image avant-feu exploitable pour la comparaison",
+  "commune": "Dunkerque",
   "departement": "59",
-  "surface_estimee_ha": 39.7,
-  "surface_min_ha": 26.0,
-  "surface_max_ha": 54.0,
+  "surface_estimee_ha": 31.4,
+  "surface_min_ha": 20.0,
+  "surface_max_ha": 42.0,
   "premier_point_chaud": "2026-08-10",
-  "dernier_point_chaud": "2026-11-30",
-  "n_points_chauds": 6,
-  "frp_total": 11.97,
+  "dernier_point_chaud": "2026-12-04",
+  "n_points_chauds": 5,
+  "frp_total": 32.75,
   "prochain_passage": "2026-12-06",
-  "calcule_le": "2026-12-04T14:55:06Z"
+  "calcule_le": "2026-12-04T23:15:27Z"
 }
