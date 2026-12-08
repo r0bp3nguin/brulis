@@ -7,9 +7,9 @@
   "surface_ha": 450.1,
   "n_polygones": 78,
   "premier_point_chaud": "2026-12-03",
-  "dernier_point_chaud": "2026-12-07",
-  "n_points_chauds": 60,
-  "frp_total": 280.18,
+  "dernier_point_chaud": "2026-12-08",
+  "n_points_chauds": 64,
+  "frp_total": 279.52,
   "image_avant": {
     "id": "S2C_31TFJ_20261122_0_L2A",
     "date": "2026-11-22",
@@ -25,5 +25,5 @@
   "nbr_avant_median": 0.404,
   "part_masquee": 0.167,
   "latence_jours": 4,
-  "calcule_le": "2026-12-07T19:40:50Z"
+  "calcule_le": "2026-12-08T05:00:20Z"
 }
