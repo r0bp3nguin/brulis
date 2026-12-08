@@ -4,10 +4,11 @@ id,feu,statut,commune,departement,surface_ha,surface_min_ha,surface_max_ha,debut
 20260806-76-saint-étienne-du-rouvray-4936112,Saint-Étienne-du-Rouvray (76),en_attente,Saint-Étienne-du-Rouvray,76,48.6,32.0,66.0,2026-08-06,2026-08-06,10,,,,,,2026-08-30,2026-08-27T17:40:40Z
 20261014-48-banassac-canilhac-4441315,Banassac-Canilhac (48),en_attente,Banassac-Canilhac,48,44.8,29.0,60.0,2026-10-14,2026-10-15,7,,,,,,2026-11-08,2026-11-05T22:00:01Z
 20260913-03-domérat-4638253,Domérat (03),en_attente,Domérat,03,42.8,28.0,58.0,2026-09-13,2026-09-14,6,,,,,,2026-10-06,2026-10-05T22:39:38Z
-20261128-54-neuves-maisons-4861611,Neuves-Maisons (54) — ouest,en_attente,Neuves-Maisons,54,39.3,26.0,53.0,2026-11-28,2026-11-28,6,,,,,,2026-12-10,2026-12-08T05:00:36Z
+20261128-54-neuves-maisons-4861611,Neuves-Maisons (54) — ouest,en_attente,Neuves-Maisons,54,39.3,26.0,53.0,2026-11-28,2026-11-28,6,,,,,,2026-12-10,2026-12-08T18:34:28Z
 20260907-59-trith-saint-léger-5033349,Trith-Saint-Léger (59) — nord,en_attente,Trith-Saint-Léger,59,34.5,22.0,47.0,2026-09-07,2026-09-12,5,,,,,,2026-10-06,2026-10-03T19:16:17Z
-20260810-59-grande-synthe-5104229,Dunkerque (59),en_attente,Dunkerque,59,32.6,21.0,44.0,2026-08-10,2026-12-07,5,,,,,,2026-12-10,2026-12-08T05:00:29Z
-20261002-78-porcheville-4898176,Porcheville (78) — nord,en_attente,Porcheville,78,32.2,21.0,43.0,2026-10-02,2026-12-03,5,,,,,,2026-12-10,2026-12-08T05:00:42Z
+20261208-11-tourouzelle-4324275,Tourouzelle (11),en_attente,Tourouzelle,11,33.2,22.0,45.0,2026-12-08,2026-12-08,5,,,,,,2026-12-10,2026-12-08T18:33:59Z
+20260810-59-grande-synthe-5104229,Dunkerque (59),en_attente,Dunkerque,59,32.6,21.0,44.0,2026-08-10,2026-12-07,5,,,,,,2026-12-11,2026-12-08T18:34:12Z
+20261002-78-porcheville-4898176,Porcheville (78) — nord,en_attente,Porcheville,78,32.2,21.0,43.0,2026-10-02,2026-12-03,5,,,,,,2026-12-11,2026-12-08T18:34:44Z
 20261005-33-saint-seurin-de-cadourne-4528078,Saint-Seurin-de-Cadourne (33),en_attente,Saint-Seurin-de-Cadourne,33,26.0,17.0,35.0,2026-10-05,2026-10-08,5,,,,,,2026-11-03,2026-10-29T21:08:20Z
 20260903-41-thoré-la-rochette-4779097,Thoré-la-Rochette (41),en_attente,Thoré-la-Rochette,41,24.4,16.0,33.0,2026-09-03,2026-09-03,5,,,,,,2026-09-27,2026-09-24T20:03:36Z
 20260724-33-le-temple-4485103,Le Temple (33) — ouest,mesure,Le Temple,33,23232.0,,,2026-07-22,2026-07-30,20679,2026-07-21,2026-07-26,2,0.15,0.358,,2026-07-27T12:42:41Z
@@ -28,7 +29,7 @@ id,feu,statut,commune,departement,surface_ha,surface_min_ha,surface_max_ha,debut
 20260814-51-couvrot-4877456,Couvrot (51) — est,mesure,Couvrot,51,386.5,,,2026-08-14,2026-09-06,5,2026-08-14,2026-09-11,28,0.15,0.062,,2026-09-11T19:11:40Z
 20260817-54-neuves-maisons-4861611,Neuves-Maisons (54) — sud,mesure,Neuves-Maisons,54,386.3,,,2026-07-28,2026-11-01,155,2026-08-16,2026-08-23,6,0.15,0.228,,2026-08-24T07:30:56Z
 20260721-76-port-jérôme-sur-seine-4948054,Port-Jérôme-sur-Seine (76) — est,mesure,Port-Jérôme-sur-Seine,76,357.4,,,2026-07-21,2026-08-12,44,2026-07-13,2026-08-10,20,0.15,0.187,,2026-08-10T17:11:09Z
-20261203-13-fos-sur-mer-4344489,Fos-sur-Mer (13) — est,mesure,Fos-sur-Mer,13,344.8,,,2026-11-03,2026-12-08,108,2026-11-22,2026-12-07,4,0.15,0.167,,2026-12-08T05:00:20Z
+20261203-13-fos-sur-mer-4344489,Fos-sur-Mer (13) — est,mesure,Fos-sur-Mer,13,344.8,,,2026-11-03,2026-12-08,108,2026-11-22,2026-12-07,4,0.15,0.167,,2026-12-08T18:33:40Z
 20260813-36-azay-le-ferron-4687103,Azay-le-Ferron (36),mesure,Azay-le-Ferron,36,333.8,,,2026-08-13,2026-08-13,7,2026-08-12,2026-08-15,2,0.15,0.372,,2026-08-16T16:42:01Z
 20260721-2B-corte-4227907,Corte (2B) — sud,mesure,Corte,2B,298.2,,,2026-07-21,2026-07-25,220,2026-07-21,2026-07-24,3,0.15,0.27,,2026-07-26T07:56:57Z
 20261028-76-port-jérôme-sur-seine-4948053,Port-Jérôme-sur-Seine (76) — est,mesure,Port-Jérôme-sur-Seine,76,285.4,,,2026-09-29,2026-10-31,17,2026-10-21,2026-10-31,3,0.15,0.452,,2026-10-31T20:00:27Z
