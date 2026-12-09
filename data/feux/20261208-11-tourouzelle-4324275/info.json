@@ -5,13 +5,13 @@
   "motif_attente": "aucune image satellite depuis le départ du feu",
   "commune": "Tourouzelle",
   "departement": "11",
-  "surface_estimee_ha": 33.2,
+  "surface_estimee_ha": 34.2,
   "surface_min_ha": 22.0,
-  "surface_max_ha": 45.0,
+  "surface_max_ha": 46.0,
   "premier_point_chaud": "2026-12-08",
-  "dernier_point_chaud": "2026-12-08",
-  "n_points_chauds": 5,
-  "frp_total": 19.78,
+  "dernier_point_chaud": "2026-12-09",
+  "n_points_chauds": 6,
+  "frp_total": 24.79,
   "prochain_passage": "2026-12-10",
-  "calcule_le": "2026-12-09T01:51:39Z"
+  "calcule_le": "2026-12-09T21:07:18Z"
 }
