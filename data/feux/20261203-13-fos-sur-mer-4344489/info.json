@@ -8,8 +8,8 @@
   "n_polygones": 78,
   "premier_point_chaud": "2026-12-03",
   "dernier_point_chaud": "2026-12-08",
-  "n_points_chauds": 64,
-  "frp_total": 279.52,
+  "n_points_chauds": 48,
+  "frp_total": 164.72,
   "image_avant": {
     "id": "S2C_31TFJ_20261122_0_L2A",
     "date": "2026-11-22",
@@ -23,7 +23,7 @@
   "tuile": "MGRS-31TFJ",
   "seuil_dnbr": 0.15,
   "nbr_avant_median": 0.404,
-  "part_masquee": 0.167,
+  "part_masquee": 0.121,
   "latence_jours": 4,
-  "calcule_le": "2026-12-08T18:33:40Z"
+  "calcule_le": "2026-12-09T01:51:27Z"
 }
