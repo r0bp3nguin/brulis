@@ -1,0 +1,29 @@
+{
+  "id": "20261207-13-fos-sur-mer-4344489",
+  "feu": "Fos-sur-Mer (13)",
+  "statut": "mesure",
+  "commune": "Fos-sur-Mer",
+  "departement": "13",
+  "surface_ha": 11.4,
+  "n_polygones": 3,
+  "premier_point_chaud": "2026-12-07",
+  "dernier_point_chaud": "2026-12-10",
+  "n_points_chauds": 40,
+  "frp_total": 150.79,
+  "image_avant": {
+    "id": "S2B_31TFJ_20261207_0_L2A",
+    "date": "2026-12-07",
+    "nuages_pct": 1.631861
+  },
+  "image_apres": {
+    "id": "S2C_31TFJ_20261209_0_L2A",
+    "date": "2026-12-09",
+    "nuages_pct": 5.358148
+  },
+  "tuile": "MGRS-31TFJ",
+  "seuil_dnbr": 0.15,
+  "nbr_avant_median": 0.428,
+  "part_masquee": 0.146,
+  "latence_jours": 2,
+  "calcule_le": "2026-12-10T22:51:36Z"
+}

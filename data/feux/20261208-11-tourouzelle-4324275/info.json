@@ -2,7 +2,7 @@
   "id": "20261208-11-tourouzelle-4324275",
   "feu": "Tourouzelle (11)",
   "statut": "en_attente",
-  "motif_attente": "aucune image satellite depuis le départ du feu",
+  "motif_attente": "images trop couvertes par les nuages ou la fumée",
   "commune": "Tourouzelle",
   "departement": "11",
   "surface_estimee_ha": 34.2,
@@ -12,6 +12,6 @@
   "dernier_point_chaud": "2026-12-09",
   "n_points_chauds": 6,
   "frp_total": 24.79,
-  "prochain_passage": "2026-12-10",
-  "calcule_le": "2026-12-10T06:15:42Z"
+  "prochain_passage": "2026-12-13",
+  "calcule_le": "2026-12-10T22:51:58Z"
 }

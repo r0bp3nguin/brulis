@@ -1,0 +1,29 @@
+{
+  "id": "20261207-64-louvie-soubiron-4302035",
+  "feu": "Louvie-Soubiron (64)",
+  "statut": "mesure",
+  "commune": "Louvie-Soubiron",
+  "departement": "64",
+  "surface_ha": 529.6,
+  "n_polygones": 52,
+  "premier_point_chaud": "2026-12-07",
+  "dernier_point_chaud": "2026-12-07",
+  "n_points_chauds": 6,
+  "frp_total": 63.18,
+  "image_avant": {
+    "id": "S2A_30TYN_20261207_0_L2A",
+    "date": "2026-12-07",
+    "nuages_pct": 12.87573
+  },
+  "image_apres": {
+    "id": "S2A_30TYN_20261210_1_L2A",
+    "date": "2026-12-10",
+    "nuages_pct": 12.227103
+  },
+  "tuile": "MGRS-30TYN",
+  "seuil_dnbr": 0.15,
+  "nbr_avant_median": 0.692,
+  "part_masquee": 0.286,
+  "latence_jours": 3,
+  "calcule_le": "2026-12-10T22:51:48Z"
+}
