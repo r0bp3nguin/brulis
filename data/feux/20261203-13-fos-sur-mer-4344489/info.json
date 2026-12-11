@@ -4,26 +4,26 @@
   "statut": "mesure",
   "commune": "Fos-sur-Mer",
   "departement": "13",
-  "surface_ha": 49.9,
-  "n_polygones": 22,
+  "surface_ha": 101.3,
+  "n_polygones": 34,
   "premier_point_chaud": "2026-12-03",
-  "dernier_point_chaud": "2026-12-10",
-  "n_points_chauds": 40,
-  "frp_total": 150.79,
+  "dernier_point_chaud": "2026-12-11",
+  "n_points_chauds": 28,
+  "frp_total": 87.1,
   "image_avant": {
     "id": "S2C_31TFJ_20261122_0_L2A",
     "date": "2026-11-22",
     "nuages_pct": 40.042862
   },
   "image_apres": {
-    "id": "S2C_31TFJ_20261209_0_L2A",
-    "date": "2026-12-09",
-    "nuages_pct": 5.358148
+    "id": "S2A_31TFJ_20261211_0_L2A",
+    "date": "2026-12-11",
+    "nuages_pct": 11.527536
   },
   "tuile": "MGRS-31TFJ",
   "seuil_dnbr": 0.15,
-  "nbr_avant_median": 0.244,
-  "part_masquee": 0.139,
-  "latence_jours": 6,
-  "calcule_le": "2026-12-10T06:15:25Z"
+  "nbr_avant_median": 0.246,
+  "part_masquee": 0.148,
+  "latence_jours": 8,
+  "calcule_le": "2026-12-11T23:35:52Z"
 }
