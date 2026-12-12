@@ -1,17 +1,29 @@
 {
   "id": "20261208-11-tourouzelle-4324275",
   "feu": "Tourouzelle (11)",
-  "statut": "en_attente",
-  "motif_attente": "images trop couvertes par les nuages ou la fumée",
+  "statut": "mesure",
   "commune": "Tourouzelle",
   "departement": "11",
-  "surface_estimee_ha": 34.2,
-  "surface_min_ha": 22.0,
-  "surface_max_ha": 46.0,
+  "surface_ha": 213.9,
+  "n_polygones": 39,
   "premier_point_chaud": "2026-12-08",
   "dernier_point_chaud": "2026-12-09",
   "n_points_chauds": 6,
   "frp_total": 24.79,
-  "prochain_passage": "2026-12-13",
-  "calcule_le": "2026-12-12T08:12:51Z"
+  "image_avant": {
+    "id": "S2B_31TDH_20261207_0_L2A",
+    "date": "2026-12-07",
+    "nuages_pct": 18.717502
+  },
+  "image_apres": {
+    "id": "S2C_31TDH_20261212_0_L2A",
+    "date": "2026-12-12",
+    "nuages_pct": 26.449373
+  },
+  "tuile": "MGRS-31TDH",
+  "seuil_dnbr": 0.15,
+  "nbr_avant_median": 0.44,
+  "part_masquee": 0.292,
+  "latence_jours": 4,
+  "calcule_le": "2026-12-12T22:16:39Z"
 }
