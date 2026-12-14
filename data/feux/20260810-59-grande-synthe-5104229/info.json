@@ -5,13 +5,13 @@
   "motif_attente": "images trop couvertes par les nuages ou la fumée",
   "commune": "Grande-Synthe",
   "departement": "59",
-  "surface_estimee_ha": 109.0,
-  "surface_min_ha": 71.0,
-  "surface_max_ha": 147.0,
+  "surface_estimee_ha": 140.7,
+  "surface_min_ha": 91.0,
+  "surface_max_ha": 190.0,
   "premier_point_chaud": "2026-08-10",
-  "dernier_point_chaud": "2026-12-12",
-  "n_points_chauds": 15,
-  "frp_total": 69.9,
+  "dernier_point_chaud": "2026-12-14",
+  "n_points_chauds": 20,
+  "frp_total": 77.97,
   "prochain_passage": "2026-12-16",
-  "calcule_le": "2026-12-13T21:43:14Z"
+  "calcule_le": "2026-12-14T06:26:02Z"
 }
