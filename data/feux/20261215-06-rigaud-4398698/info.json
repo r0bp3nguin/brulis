@@ -1,17 +1,29 @@
 {
   "id": "20261215-06-rigaud-4398698",
   "feu": "Rigaud (06)",
-  "statut": "en_attente",
-  "motif_attente": "aucune image satellite depuis le départ du feu",
+  "statut": "mesure",
   "commune": "Rigaud",
   "departement": "06",
-  "surface_estimee_ha": 38.1,
-  "surface_min_ha": 25.0,
-  "surface_max_ha": 51.0,
+  "surface_ha": 160.8,
+  "n_polygones": 21,
   "premier_point_chaud": "2026-12-15",
   "dernier_point_chaud": "2026-12-15",
   "n_points_chauds": 5,
   "frp_total": 35.98,
-  "prochain_passage": "2026-12-17",
-  "calcule_le": "2026-12-16T07:42:02Z"
+  "image_avant": {
+    "id": "S2A_32TLP_20261211_1_L2A",
+    "date": "2026-12-11",
+    "nuages_pct": 0.047469
+  },
+  "image_apres": {
+    "id": "S2C_32TLP_20261216_0_L2A",
+    "date": "2026-12-16",
+    "nuages_pct": 54.985869
+  },
+  "tuile": "MGRS-32TLP",
+  "seuil_dnbr": 0.15,
+  "nbr_avant_median": 0.422,
+  "part_masquee": 0.277,
+  "latence_jours": 1,
+  "calcule_le": "2026-12-16T17:17:45Z"
 }
