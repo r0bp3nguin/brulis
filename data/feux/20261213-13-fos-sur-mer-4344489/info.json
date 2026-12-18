@@ -5,13 +5,13 @@
   "motif_attente": "images trop couvertes par les nuages ou la fumée",
   "commune": "Fos-sur-Mer",
   "departement": "13",
-  "surface_estimee_ha": 203.8,
-  "surface_min_ha": 132.0,
+  "surface_estimee_ha": 204.0,
+  "surface_min_ha": 133.0,
   "surface_max_ha": 275.0,
   "premier_point_chaud": "2026-12-13",
-  "dernier_point_chaud": "2026-12-16",
-  "n_points_chauds": 40,
-  "frp_total": 177.08,
+  "dernier_point_chaud": "2026-12-18",
+  "n_points_chauds": 41,
+  "frp_total": 186.98,
   "prochain_passage": "2026-12-20",
-  "calcule_le": "2026-12-18T12:51:30Z"
+  "calcule_le": "2026-12-18T20:30:56Z"
 }
