@@ -5,13 +5,13 @@
   "motif_attente": "images trop couvertes par les nuages ou la fumée",
   "commune": "Donges",
   "departement": "44",
-  "surface_estimee_ha": 56.0,
-  "surface_min_ha": 36.0,
-  "surface_max_ha": 76.0,
+  "surface_estimee_ha": 29.5,
+  "surface_min_ha": 19.0,
+  "surface_max_ha": 40.0,
   "premier_point_chaud": "2026-12-14",
   "dernier_point_chaud": "2026-12-16",
-  "n_points_chauds": 9,
-  "frp_total": 8.59,
+  "n_points_chauds": 5,
+  "frp_total": 4.64,
   "prochain_passage": "2026-12-19",
-  "calcule_le": "2026-12-17T20:35:18Z"
+  "calcule_le": "2026-12-18T12:52:23Z"
 }
