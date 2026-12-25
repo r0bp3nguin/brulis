@@ -1,7 +1,7 @@
 {
   "id": "20261216-2B-soveria-4233910",
   "feu": "Soveria (2B)",
-  "statut": "en_attente",
+  "statut": "ecarte",
   "motif_attente": "images trop couvertes par les nuages ou la fumée",
   "commune": "Soveria",
   "departement": "2B",
@@ -12,6 +12,6 @@
   "dernier_point_chaud": "2026-12-16",
   "n_points_chauds": 5,
   "frp_total": 78.99,
-  "prochain_passage": "2026-12-26",
-  "calcule_le": "2026-12-25T13:53:44Z"
+  "calcule_le": "2026-12-25T21:18:49Z",
+  "motif_ecarte": "couvert végétal insuffisant avant le feu (NBR 0.13) — chaume, sol nu ou site industriel, pas un feu de végétation"
 }
