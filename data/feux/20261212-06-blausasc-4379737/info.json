@@ -1,17 +1,29 @@
 {
   "id": "20261212-06-blausasc-4379737",
   "feu": "Blausasc (06)",
-  "statut": "ecarte",
-  "motif_attente": "images trop couvertes par les nuages ou la fumée",
+  "statut": "mesure",
   "commune": "Blausasc",
   "departement": "06",
-  "surface_estimee_ha": 35.8,
-  "surface_min_ha": 23.0,
-  "surface_max_ha": 48.0,
+  "surface_ha": 3.2,
+  "n_polygones": 1,
   "premier_point_chaud": "2026-12-12",
-  "dernier_point_chaud": "2026-12-15",
-  "n_points_chauds": 6,
-  "frp_total": 5.84,
-  "calcule_le": "2026-12-21T23:01:11Z",
-  "motif_ecarte": "images exploitables, mais aucune trace de brûlé au seuil retenu"
+  "dernier_point_chaud": "2026-12-25",
+  "n_points_chauds": 5,
+  "frp_total": 4.48,
+  "image_avant": {
+    "id": "S2A_32TLP_20261211_1_L2A",
+    "date": "2026-12-11",
+    "nuages_pct": 0.047469
+  },
+  "image_apres": {
+    "id": "S2A_32TLP_20261221_1_L2A",
+    "date": "2026-12-21",
+    "nuages_pct": 17.047302
+  },
+  "tuile": "MGRS-32TLP",
+  "seuil_dnbr": 0.15,
+  "nbr_avant_median": 0.356,
+  "part_masquee": 0.036,
+  "latence_jours": 9,
+  "calcule_le": "2026-12-25T13:53:27Z"
 }
