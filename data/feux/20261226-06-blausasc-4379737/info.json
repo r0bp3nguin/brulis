@@ -1,0 +1,29 @@
+{
+  "id": "20261226-06-blausasc-4379737",
+  "feu": "Blausasc (06)",
+  "statut": "mesure",
+  "commune": "Blausasc",
+  "departement": "06",
+  "surface_ha": 67.3,
+  "n_polygones": 14,
+  "premier_point_chaud": "2026-12-26",
+  "dernier_point_chaud": "2026-12-29",
+  "n_points_chauds": 6,
+  "frp_total": 6.43,
+  "image_avant": {
+    "id": "S2C_32TLP_20261226_0_L2A",
+    "date": "2026-12-26",
+    "nuages_pct": 0.02259
+  },
+  "image_apres": {
+    "id": "S2A_32TLP_20261228_0_L2A",
+    "date": "2026-12-28",
+    "nuages_pct": 9.312764
+  },
+  "tuile": "MGRS-32TLP",
+  "seuil_dnbr": 0.15,
+  "nbr_avant_median": 0.596,
+  "part_masquee": 0.067,
+  "latence_jours": 2,
+  "calcule_le": "2026-12-29T15:05:14Z"
+}
