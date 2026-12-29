@@ -1,17 +1,29 @@
 {
   "id": "20261213-13-fos-sur-mer-4344489",
   "feu": "Fos-sur-Mer (13)",
-  "statut": "ecarte",
-  "motif_attente": "images trop couvertes par les nuages ou la fumée",
+  "statut": "mesure",
   "commune": "Fos-sur-Mer",
   "departement": "13",
-  "surface_estimee_ha": 142.1,
-  "surface_min_ha": 92.0,
-  "surface_max_ha": 192.0,
+  "surface_ha": 1.2,
+  "n_polygones": 1,
   "premier_point_chaud": "2026-12-13",
-  "dernier_point_chaud": "2026-12-18",
-  "n_points_chauds": 21,
-  "frp_total": 75.38,
-  "calcule_le": "2026-12-29T15:04:52Z",
-  "motif_ecarte": "couvert végétal insuffisant avant le feu (NBR 0.06) — chaume, sol nu ou site industriel, pas un feu de végétation"
+  "dernier_point_chaud": "2026-12-29",
+  "n_points_chauds": 82,
+  "frp_total": 252.11,
+  "image_avant": {
+    "id": "S2C_31TFJ_20261212_0_L2A",
+    "date": "2026-12-12",
+    "nuages_pct": 4.156945
+  },
+  "image_apres": {
+    "id": "S2C_31TFJ_20261229_0_L2A",
+    "date": "2026-12-29",
+    "nuages_pct": 0.040893
+  },
+  "tuile": "MGRS-31TFJ",
+  "seuil_dnbr": 0.15,
+  "nbr_avant_median": 0.322,
+  "part_masquee": 0.13,
+  "latence_jours": 16,
+  "calcule_le": "2026-12-29T22:13:10Z"
 }
